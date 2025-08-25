@@ -1,0 +1,6 @@
+.venv
+__pycache__
+*.pyc
+
+# for manual testing
+main.py
